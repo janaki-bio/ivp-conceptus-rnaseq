@@ -93,7 +93,10 @@ The package versions used for the results are recorded in `renv.lock`. To instal
 
 ## Citation
 
-If you use this code, please cite the repository (see `CITATION.cff`) and Behrens et al. (2025).
+If you use this code, please cite the following -
+Balasubramanian, J. (2026). IVP vs IVV day-15 bovine conceptuses: embryonic disc and extra-embryonic membrane RNA-seq analysis (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24579460
+
+Behrens, T., Balasubramanian, J., Ivask, M., Nõmm, M., Kavak, A., Bojsen-Møller Secher, J., Kadarmideen, H. N., & Rabaglino, M. B. (2025). In vitro processes alter the embryonic disc epigenome and transcriptome in the pre-implantation elongated bovine embryo. Biology of Reproduction, 115(2), 348–360. https://doi.org/10.1093/biolre/ioaf095
 
 ## Licence
 
