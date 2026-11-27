@@ -1,38 +1,23 @@
-cff-version: 1.2.0
-message: "If you use this code, please cite it as below, together with Behrens et al. (2025)."
-title: "IVP vs IVV day-15 bovine conceptuses: embryonic disc and extra-embryonic membrane RNA-seq analysis"
-type: software
-authors:
-  - family-names: Balasubramanian
-    given-names: Janaki
-date-released: 2026-11-04
-license: MIT
-repository-code: "https://github.com/janaki-bio/ivp-conceptus-rnaseq"
-url: "https://github.com/janaki-bio/ivp-conceptus-rnaseq"
-references:
-  - type: article
-    title: "In vitro processes alter the embryonic disc epigenome and transcriptome in the pre-implantation elongated bovine embryo"
-    authors:
-      - family-names: Behrens
-        given-names: Thomas
-      - family-names: Balasubramanian
-        given-names: Janaki
-      - family-names: Ivask
-        given-names: Marilin
-      - family-names: Nõmm
-        given-names: Monika
-      - family-names: Kavak
-        given-names: Ants
-      - family-names: Bojsen-Møller Secher
-        given-names: Jan
-      - family-names: Kadarmideen
-        given-names: Haja N.
-      - family-names: Rabaglino
-        given-names: Maria Belen
-    journal: "Biology of Reproduction"
-    volume: 115
-    issue: 2
-    start: 348
-    end: 360
-    year: 2025
-    doi: "10.1093/biolre/ioaf095"
+version: 1.0.0
+abstract: >-
+  Reproducible R/Bioconductor pipeline for an exploratory RNA-seq analysis of the embryonic disc and
+  extra-embryonic membranes of same-length day-15 bovine conceptuses produced in vitro (IVP) or in vivo (IVV):
+  QC, DESeq2 differential expression, a paired tissue x group interaction model, GO/KEGG enrichment (ORA, GSEA),
+  disc-score adjustment and within-cohort sensitivity analyses, with scripts that regenerate every figure and
+  table of the accompanying report.
+keywords:
+  - RNA-seq
+  - DESeq2
+  - GSEA
+  - bovine embryo
+  - in vitro embryo production
+  - conceptus elongation
+  - reproducible research
+doi: "10.5281/zenodo.24579459"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24579459"
+    description: "Concept DOI (all versions; resolves to the latest version)"
+  - type: doi
+    value: "10.5281/zenodo.24579460"
+    description: "Version DOI for v1.0.0"
